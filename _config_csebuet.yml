@@ -1,0 +1,7 @@
+# Overrides for the CSE BUET departmental copy (cse.buet.ac.bd/bsadd/), built by build-csebuet.sh
+baseurl: "/bsadd"
+hide_connect: true   # alumni directory stays on bsadd.github.io only
+exclude:
+  - runlocal.sh
+  - build-csebuet.sh
+  - connect

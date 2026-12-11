@@ -21,6 +21,7 @@ collections:
     output: true 
     permalink: blogs/:path/
 
-
-  
-  
+# not part of the site
+exclude:
+  - runlocal.sh
+  - build-csebuet.sh

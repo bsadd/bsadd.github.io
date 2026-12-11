@@ -71,6 +71,7 @@ permalink: /activities/
                         {% assign reverse_posts = site.data.activitiesSummary | reverse %}
 
                         {% for activity in reverse_posts %}
+                        {% if site.hide_connect and activity.title contains 'href="connect' %}{% continue %}{% endif %}
                         <tr>
                             <td><b>{{ activity.date }}</b></td>
                             <td>
